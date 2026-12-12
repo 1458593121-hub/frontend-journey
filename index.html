@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我的作品集 | 前端 & 自动化测试</title>
+  <!-- 上线后把上面这行改成：<title>张三 | 前端开发</title> -->
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --line: #262b35;
+      --text: #e7eaf0;
+      --sub: #9aa4b2;
+      --accent: #4f9cf9;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 56px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+    }
+
+    .wrap { max-width: 720px; margin: 0 auto; }
+
+    /* 顶部：名字 + 一句话介绍 */
+    header { padding: 8px 0 28px; }
+
+    h1 {
+      font-size: 26px;
+      margin: 0 0 10px;
+      letter-spacing: .5px;
+    }
+
+    .intro {
+      color: var(--sub);
+      font-size: 15px;
+      margin: 0;
+    }
+
+    /* 技能标签 */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .tag {
+      font-size: 13px;
+      color: var(--accent);
+      border: 1px solid var(--line);
+      background: var(--card);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* 区块标题 */
+    h2 {
+      font-size: 15px;
+      color: var(--sub);
+      font-weight: 600;
+      letter-spacing: 1px;
+      margin: 32px 0 14px;
+      text-transform: uppercase;
+    }
+
+    /* 项目卡片：手机上自动变成单列 */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+      transition: transform .2s ease, border-color .2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: #3a4250;
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+    }
+
+    .card p {
+      margin: 0 0 14px;
+      font-size: 14px;
+      color: var(--sub);
+    }
+
+    .card a {
+      font-size: 14px;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .card a:hover { text-decoration: underline; }
+
+    /* 底部 */
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--sub);
+    }
+
+    footer a { color: var(--sub); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- ===== 1. 改这里：你的名字和一句话介绍 ===== -->
+    <header>
+      <h1>你的名字</h1>
+      <p class="intro">
+        在读大专生，方向：前端开发（Vue）+ 自动化测试。<br />
+        正在把学到的东西做成能打开的项目。
+      </p>
+
+      <!-- ===== 2. 改这里：你会的技术，别写没学过的 ===== -->
+      <div class="tags">
+        <span class="tag">HTML / CSS</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">Vue 3</span>
+        <span class="tag">MySQL 基础</span>
+        <span class="tag">Playwright（学习中）</span>
+      </div>
+    </header>
+
+    <!-- ===== 3. 项目区：先占位，做完一个换一个 ===== -->
+    <h2>项目</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>项目一 · 静态页面</h3>
+        <p>HTML/CSS 手写响应式页面，Flex + Grid 布局。</p>
+        <a href="#">查看（待替换）</a>
+      </div>
+
+      <div class="card">
+        <h3>项目二 · 待定</h3>
+        <p>做完第一个项目后替换这里。</p>
+        <a href="#">查看（待替换）</a>
+      </div>
+    </div>
+
+    <!-- ===== 4. 联系方式 ===== -->
+    <h2>联系</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>GitHub</h3>
+        <p>所有代码都在这里。</p>
+        <a href="https://github.com/">github.com/你的用户名</a>
+      </div>
+    </div>
+
+    <footer>
+      © 2026 · 用 HTML/CSS 手写，没有用模板
+    </footer>
+
+  </div>
+</body>
+</html>

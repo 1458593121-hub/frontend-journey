@@ -1,0 +1,21 @@
+.k1{
+    border-radius: 10px;
+    padding: 10px;
+    border: 10px solid #ccc;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.k2{
+    border-radius: 10px;
+    padding: 20px;
+    border: 10px solid #ccc;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+main {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.k1:hover, .k2:hover {
+  transform: translateY(-4px);
+}
